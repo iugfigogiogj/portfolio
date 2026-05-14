@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Максим Вдовенко | Разработка сайтов</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            background: linear-gradient(135deg, #0A1D3E, #1E3A5F);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        .badge {
+            display: inline-block;
+            background: #FFD700;
+            color: #0A1D3E;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+        .section {
+            background: white;
+            margin: 30px 0;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .section h2 {
+            color: #0A1D3E;
+            margin-bottom: 20px;
+            border-left: 4px solid #2B6CB0;
+            padding-left: 15px;
+        }
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+        .project-card {
+            background: #f9f9f9;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+        .project-img {
+            height: 200px;
+            background-size: cover;
+            background-position: center;
+        }
+        .project-info {
+            padding: 20px;
+        }
+        .project-info h3 {
+            color: #0A1D3E;
+            margin-bottom: 10px;
+        }
+        .project-link {
+            display: inline-block;
+            margin-top: 10px;
+            color: #2B6CB0;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .project-link:hover {
+            text-decoration: underline;
+        }
+        .competition {
+            background: #FFF3CD;
+            border-left: 4px solid #FFD700;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+        .contacts {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+        .contact-btn {
+            display: inline-block;
+            background: #2B6CB0;
+            color: white;
+            padding: 10px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+        .contact-btn:hover {
+            background: #1E3A5F;
+        }
+        .price {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #2B6CB0;
+            margin-top: 10px;
+        }
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #666;
+        }
+        @media (max-width: 768px) {
+            header h1 { font-size: 1.8rem; }
+            .section { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Максим Вдовенко</h1>
+        <p>Разработка сайтов под ключ</p>
+        <div class="badge">🏆 Диплом II степени — «БунтСтуд» 2026</div>
+    </header>
+
+    <div class="container">
+        <div class="section">
+            <h2>👨‍💻 Обо мне</h2>
+            <p>Я выпускник ДВССК по специальности «Информационные системы и программирование».<br>
+            Работаю в Центре занятости населения г. Большой Камень, поэтому хорошо понимаю задачи бизнеса.<br>
+            <strong>Делаю сайты быстро, понятно и удобно для пользователей.</strong></p>
+        </div>
+
+        <div class="section">
+            <h2>🖥️ Мои работы</h2>
+            <div class="projects">
+                <div class="project-card">
+                    <div class="project-img" style="background-image: url('https://iugfigogiogj.github.io/czn_bolshoy_kamen_2026/og-image.png');"></div>
+                    <div class="project-info">
+                        <h3>Центр занятости населения</h3>
+                        <p>Информационный портал с новостями, вакансиями, отзывами и админ-панелью.</p>
+                        <a href="https://iugfigogiogj.github.io/czn_bolshoy_kamen_2026/" class="project-link" target="_blank">🔗 Посмотреть сайт →</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-img" style="background-image: url('https://avatars.mds.yandex.net/i?id=a36de6c981374ad896423de6ebe3c417_sr-5353565-images-thumbs&n=13'); background-size: contain; background-repeat: no-repeat; background-color: #0A1D3E;"></div>
+                    <div class="project-info">
+                        <h3>Сайт ДВССК — Диплом II степени</h3>
+                        <p>Официальный сайт колледжа. Разработка в рамках конкурса «БунтСтуд».</p>
+                        <a href="https://iugfigogiogj.github.io/dvssk-official-site/" class="project-link" target="_blank">🔗 Посмотреть сайт →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="competition">
+            <strong>🏆 Диплом II степени</strong> — краевой конкурс креативных web-сайтов «БунтСтуд»<br>
+            <em>Номинация: «Официальный сайт образовательного учреждения»</em>
+        </div>
+
+        <div class="section">
+            <h2>💰 Услуги и цены</h2>
+            <ul style="margin-left: 20px;">
+                <li>📄 Сайт-визитка (3-5 страниц) — <strong>5 000 – 7 000 ₽</strong></li>
+                <li>🏢 Сайт компании (до 10 страниц) — <strong>10 000 – 12 000 ₽</strong></li>
+                <li>🛍️ Интернет-магазин — <strong>15 000 – 20 000 ₽</strong></li>
+                <li>⚙️ Доработки и поддержка — <strong>от 500 ₽/час</strong></li>
+            </ul>
+            <p class="price">⏱️ Срок: сайт-визитка за 2-3 дня</p>
+        </div>
+
+        <div class="section">
+            <h2>📞 Свяжитесь со мной</h2>
+            <div class="contacts">
+                <a href="https://t.me/mortem59" class="contact-btn" target="_blank">💬 Telegram: @mortem59</a>
+                <a href="tel:89143495274" class="contact-btn" style="background: #00A650;">📞 8 (914) 349-52-74</a>
+                <a href="mailto:mvdovenko.m@gmail.com" class="contact-btn" style="background: #6c757d;">✉️ mvdovenko.m@gmail.com</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Максим Вдовенко — разработка сайтов</p>
+    </footer>
+</body>
+</html>
